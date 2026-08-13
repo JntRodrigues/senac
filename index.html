@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./assests/CSS/style.css">
+
+    <link rel="shortcut icon" href="./assests/img/favicon.ico" type="image/x-icon">
+
+    <!-- importação dos boxicons -->
+
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+
+    <!-- cdn dp swiper -->
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+
+    <!-- link do google fonts ------- Font: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>Senac TI36</title>
+
+</head>
+
+
+<body>
+
+    <header class="container">
+        <img src="./assests/img/logo_senac_default.png" alt="">
+        <nav>
+            <a href="#home">home</a>
+            <a href="#sobre">sobre</a>
+            <a href="#blog">blog</a>
+            <a href="#explore">explore</a>
+            
+        </nav>
+
+         <a href=""><button>Meu senac<svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="M16 6.09V4.5A2.5 2.5 0 0 0 13.5 2h-3A2.5 2.5 0 0 0 8 4.5v1.59C5.17 6.57 3 9.03 3 12v8c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-8c0-2.97-2.17-5.43-5-5.91M10 4.5c0-.28.22-.5.5-.5h3c.28 0 .5.22.5.5V6h-4zM9 20v-2h6v2zm6-4H9v-2h6zm2 4v-6c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v6H5v-8c0-2.21 1.79-4 4-4h6c2.21 0 4 1.79 4 4v8z"></path>
+            </svg></button>
+        </a>
+    </header>
+
+    <main>     
+
+        <section id="home">
+            <div class="container">
+                <input type="search" name="" id=""placeholder="O que você Procura?"></div>
+        </section>
+
+        <section id="sobre">
+            <h2 class="titulo">Sobre Nós</h2>
+
+            <div class="container">
+                
+                <div class="textoSobre">
+                    <h3>Senac São Miguel Paulista</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates at fugit ea similique magni ab, excepturi nulla reiciendis fugiat sapiente dolorum ut. Quidem praesentium consequuntur perspiciatis ut distinctio, placeat velit sed, accusantium nulla animi dignissimos hic cum quam commodi, accusamus obcaecati esse fugit. Quam sint provident, architecto molestias enim rem.</p>
+                    <a href=""><button>VerMais</button></a>
+                </div>
+
+                <figure>
+                    <img src="./assests/img/senacSaoMiguel.webp" alt="">
+                    <figcaption>Fachada são miguel</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- section#blog>h2.titulo+.container>h3+p+a>button -->
+
+        <section id="blog">
+
+            <h2 class="titulo">Historias do Senac</h2>
+            <div class="container">
+                <h3>Senac na minha historia</h3>
+                <p>Conheça as historias na nova seção do blog</p>
+                <a href=""><button>Conhecer historias</button></a>
+            </div>
+
+        </section>
+
+        <!-- section#explore>h2.titulo+.container>article.cardExplore*3>img+h3+p+a>button -->
+
+        <section id="explore">
+            <h2 class="titulo">Explore Senac</h2>
+
+            <div class="container">
+
+                <article class="cardExplore forum">
+                    <img src="./assests/img/logo_senac_explore.png" alt="">
+                    <h3>Diálogos sobre o futuro da educação</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto nam expedita nihil?</p>
+                    <a href=""><button>Fazer Inscrição</button></a>
+                </article>
+
+                <article class="cardExplore pesquiusa">
+                    <img src="./assests/img/logo_senac_explore.png" alt="">
+                    <h3>Panorama EPT</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis libero numquam amet.</p>
+                    <a href=""><button>Conferir Pesquisa</button></a>
+                </article>
+
+                <article class="cardExplore campanha">
+                    <img src="./assests/img/logo_senac_explore.png" alt="">
+                    <h3>quer fazer? <br> Senac</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque a non quaerat.</p>
+                    <a href=""><button>Conhecer campanha</button></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- section#depoimento>h2.título+.container -->
+
+        <section id="depoimento">
+            <h2 class="titulo"></h2>
+            <div class="container">
+                 <swiper-container
+      class="mySwiper"
+      pagination="true"
+      pagination-clickable="true"
+      space-between="30"
+      slides-per-view="3"
+    >
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+
+      </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+
+      </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+      <swiper-slide class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVsLOLcUZ8ehQbEsjNAgMzFY3eV-xeZpO8pKppKC_bww&s=10" alt="">
+        <h3>Breaking tech</h3>
+
+        <div class="estrela">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="36" height="36"  
+            fill="#eeb519" viewBox="0 0 24 24"  
+            transform="scale(-1,1) ">
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="m4.83 12.49 2.04 1.83-.83 2.9-1 3.5c-.12.4.03.84.37 1.08.34.25.8.26 1.14.02l3-2L12 18.19l2.45 1.63 3 2a.99.99 0 0 0 1.14-.02c.34-.25.49-.68.37-1.08l-1-3.5-.83-2.9 2.04-1.83 2.5-2.25c.3-.27.41-.69.28-1.06-.13-.38-.47-.64-.87-.68l-3.15-.25-2.56-.2-2.47-5.46a.998.998 0 0 0-1.82 0L8.61 8.05l-2.56.2-3.15.25c-.4.03-.74.3-.87.68s-.02.8.28 1.06l2.5 2.25Zm1.39-2.25 2.52-.2.62-.05.59-.05.84-1.86 1.2-2.66 1.2 2.66.84 1.86.59.05.62.05 2.52.2.83.07-.77.69-2.5 2.25-.46.42.17.6 1.25 4.38-3.74-2.49-.55-.37-.55.37-3.74 2.49 1.25-4.38.17-.6-.46-.42L6.16 11l-.77-.69z"></path>
+            </svg>
+
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus, cum! Perferendis, nulla.</p>
+    </swiper-slide>
+
+    </swiper-container>
+            </div>
+            
+  
+
+
+
+        </section>
+    </main>
+
+ 
+    <footer>
+    
+        <div class="container">
+            <article class="email">
+                <p>tecnicoeminformatica@gmail.com</p>
+            </article>
+    
+            <article class="txt">
+                <h3> &copy; Senac TI36 todos os direitos reservados 2026</h3>
+            </article>
+    
+            <article class="logosenac">
+                <img src="./assests/img/logo_senac_white.png" alt="">
+            </article>
+    
+            </div>
+        
+        </footer>
+ 
+        <!-- CDN Javascript do swiper -->
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle
+min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+
+</body>
+
+</html>
